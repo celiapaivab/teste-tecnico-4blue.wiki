@@ -68,12 +68,15 @@ Também existe a regra informada na interface:
 | CT04 | Criar conta com todos os campos válidos | Conta criada com sucesso |
 | CT05 | Criar conta com todos os campos vazios | Sistema deve impedir cadastro |
 | CT06 | Criar conta com nome inválido | Sistema deve exibir erro de validação |
-| CT07 | Criar conta com email inválido | Sistema deve exibir erro de validação |
-| CT08 | Criar conta com telefone em formato inválido | Sistema deve validar formato |
-| CT09 | Criar conta com senha menor que 8 caracteres | Sistema deve impedir cadastro |
-| CT10 | Criar conta com senha sem caractere especial | Sistema deve impedir cadastro |
-| CT11 | Criar conta com senha e confirmação diferentes | Sistema deve exibir erro |
-| CT12 | Criar conta com email já utilizado | Sistema deve impedir cadastro duplicado |
+| CT07 | Criar conta com telefone inválido | Sistema deve exibir erro de validação |
+| CT08 | Criar conta com telefone vazio | Sistema deve impedir cadastro |
+| CT09 | Criar conta com email inválido | Sistema deve exibir erro de validação |
+| CT10 | Criar conta com email vazio | Sistema deve impedir cadastro |
+| CT11 | Criar conta com senha menor que 8 caracteres | Sistema deve impedir cadastro |
+| CT12 | Criar conta com senha sem caractere especial | Sistema deve impedir cadastro |
+| CT13 | Criar conta com senha vazia | Sistema deve impedir cadastro |
+| CT14 | Criar conta com senha e confirmação diferentes | Sistema deve exibir erro |
+| CT15 | Criar conta com todos os dados inválidos | Sistema deve impedir cadastro |
 
 ---
 
@@ -88,13 +91,13 @@ O formulário de login possui os campos:
 
 | ID | Condição | Resultado Esperado |
 |----|----|----|
-| CT13 | Login com credenciais válidas | Usuário deve acessar a tela de sucesso |
-| CT14 | Login com senha incorreta | Sistema deve exibir mensagem de erro |
-| CT15 | Login com email inexistente | Sistema deve impedir acesso |
-| CT16 | Login com email inválido | Sistema deve validar formato do email |
-| CT17 | Login com campo email vazio | Sistema deve impedir envio |
-| CT18 | Login com campo senha vazio | Sistema deve impedir envio |
-| CT19 | Login com ambos campos vazios | Sistema deve validar campos obrigatórios |
+| CT16 | Login com credenciais válidas | Usuário deve acessar a tela de sucesso |
+| CT17 | Login com senha incorreta | Sistema deve exibir mensagem de erro |
+| CT18 | Login com email inexistente | Sistema deve impedir acesso |
+| CT19 | Login com email inválido | Sistema deve validar formato do email |
+| CT20 | Login com campo email vazio | Sistema deve impedir envio |
+| CT21 | Login com campo senha vazio | Sistema deve impedir envio |
+| CT22 | Login com ambos campos vazios | Sistema deve validar campos obrigatórios |
 
 ---
 
