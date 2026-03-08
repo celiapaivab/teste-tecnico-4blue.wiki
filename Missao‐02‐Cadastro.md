@@ -1,6 +1,6 @@
 # Missão 02 - Testes de Criação de Conta
 
-- **Data e Hora do Início:**  08/03/2026 - 14:00
+- **Data e Hora do Início:**  08/03/2026 - 15:00
 - **Nome do Testador:** Celia Bruno  
 - **Módulo:** Cadastro de Usuário
 
@@ -78,3 +78,8 @@ Cadastro com dados válidos foi concluído com sucesso:
 - Submissão do formulário com **todos os dados inválidos** foi concluída com sucesso.
 
 ---
+
+# Perguntas
+
+- Quais são as **regras de validação esperadas** para os campos de nome, telefone, email e senha (formato, caracteres permitidos e tamanho)?
+- O sistema deveria **impedir a criação de conta quando houver campos vazios, dados inválidos ou confirmação de senha diferente**?
