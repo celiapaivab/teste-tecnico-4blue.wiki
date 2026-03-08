@@ -1,6 +1,6 @@
 # Missão 01 - Testes Visuais e Template
 
-- **Data e Hora do Início:**  08/03/2026 14:45
+- **Data e Hora do Início:**  08/03/2026 - 14:45
 - **Nome do Testador:** Celia Bruno  
 - **Módulo:** Interface (Login e Criação de Conta)
 
@@ -50,4 +50,3 @@
 # Perguntas
 
 - Existe algum guideline de design ou design system definido para a interface?
-- Existe padronização definida para textos de labels e placeholders?
